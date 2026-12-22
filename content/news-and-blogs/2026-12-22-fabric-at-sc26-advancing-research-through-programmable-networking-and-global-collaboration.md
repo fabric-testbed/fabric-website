@@ -2,7 +2,7 @@
 title: " FABRIC at SC26: Advancing Research Through Programmable Networking and
   Global Collaboration"
 date: 2026-12-22
-type: news
+type: blog
 category: announcements
 excerpt: At SC26, FABRIC demonstrated how programmable research infrastructure
   and global collaboration are advancing scientific discovery. Through
@@ -19,7 +19,7 @@ excerpt: At SC26, FABRIC demonstrated how programmable research infrastructure
   research, expanding access to advanced infrastructure, and supporting
   collaboration across the global research community.
 tags:
-  - news
+  - announcement
 ---
 What if a researcher in South Africa needed to tap into advanced microscopy resources in California? At SC26 in Chicago, the International Conference for High Performance Computing, Networking, Storage, and Analysis, FABRIC and its partners showed how programmable networks can help make that possible.
 
